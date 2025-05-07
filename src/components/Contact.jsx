@@ -24,11 +24,11 @@ const Contact = () => {
   };
 
   return (
-    <section className="min-h-screen bg-gray-400 py-20">
+    <section className="min-h-screen bg-orange-50 py-20">
       <div className="container mx-auto px-6 md:px-12 lg:px-20">
         <h2 className="text-4xl font-bold text-center text-gray-800 mb-12">Contact Us</h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <div className="md:grid-cols-2 md:gap-10">
           {/* Contact Form */}
           <div className="bg-gray-100 p-8 rounded-lg shadow-lg">
             <h3 className="text-2xl font-semibold text-gray-800 mb-6">Send Us a Message</h3>
@@ -55,7 +55,7 @@ const Contact = () => {
               ></textarea>
               <button
                 type="submit"
-                className="bg-orange-500 hover:bg-orange-600 text-white py-3 px-6 rounded w-full"
+                className="bg-orange-500 hover:bg-orange-600 text-white py-3 px-6  rounded w-full"
               >
                 Send Message
               </button>
@@ -63,7 +63,7 @@ const Contact = () => {
           </div>
 
           {/* Contact Information */}
-          <div className="space-y-6">
+          <div className="md:m-5  ">
             <div className="bg-white p-8 rounded-lg shadow-lg">
               <h3 className="text-2xl font-semibold text-gray-800 mb-4">Contact Information</h3>
               <p><strong>Phone:</strong> +91 9060725359</p>

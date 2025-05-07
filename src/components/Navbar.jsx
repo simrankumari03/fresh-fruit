@@ -18,9 +18,9 @@ const Navbar = () => {
 
   return (
     <nav>
-      <div className='container flex justify-between items-center py-4 md:pt-4'>
+      <div className=' container flex justify-between items-center py-4 md:pt-4'>
         <div className='text-2xl flex items-center gap-2 font-bold uppercase'>
-          <p className='text-red-500'>Fruit</p>
+          <p className='ml-10 text-red-500'>Fruit</p>
           <p className='text-orange-500'>Store</p>
           <FaLeaf className='text-green-500' />
         </div>

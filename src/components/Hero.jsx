@@ -8,7 +8,7 @@ const Hero = () => {
       style={{ backgroundImage: "url('/images/background.jpg')" }}
     >
       
-      <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/20"></div>
+      <div className="absolute inset-0 bg-orange-50"></div>
 
       <div className="container relative z-10 grid grid-cols-1 md:grid-cols-2 min-h-[650px] text-white">
         
@@ -18,7 +18,7 @@ const Hero = () => {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1 }}
         >
-          <div className="text-center md:text-left space-y-6">
+          <div className="ml-10 text-black text-center md:text-left space-y-6">
             <motion.h1
               className="text-5xl lg:text-6xl font-bold leading-relaxed"
               initial={{ opacity: 0, y: -20 }}
